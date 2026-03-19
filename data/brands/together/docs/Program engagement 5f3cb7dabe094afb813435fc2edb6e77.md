@@ -1,0 +1,7 @@
+# Program engagement
+
+Michele: "We **have people who are saying that they want to do a mentorship program** or that is a resource that they find valuable. The thing that has is like the red flag, in the back of my mind, is **there's a difference between people who want it and people who will actually engage with it.**" - [Link to snippet](https://us-23586.app.gong.io/call?id=4598190880590269565&highlights=%5B%7B%22type%22%3A%22SHARE%22%2C%22from%22%3A98%2C%22to%22%3A114%7D%5D)
+
+Michele: "Something like this because the thing that comes into my brain is people worried about, I don't have the time right? To commit to something..."[Link to snippet](https://us-23586.app.gong.io/call?id=4598190880590269565&highlights=%5B%7B%22type%22%3A%22SHARE%22%2C%22from%22%3A730%2C%22to%22%3A743%7D%5D)
+
+Morgan: "And then we could also see on the backend, right? Like, oh, okay, they have met or X number of matches have met X number of times, right? But if we tried to do some of that, it was a little bit too late. And so folks were like, no, we haven't met at all or like just not responsive. And so then it's like, well, I don't, I met with my mentee one time, you know, so. Yeah, it just was kind of messy. It fizzled out really quick."[Link to snippet](https://us-23586.app.gong.io/call?id=8746600241300728274&highlights=%5B%7B%22type%22%3A%22SHARE%22%2C%22from%22%3A248%2C%22to%22%3A273%7D%5D)

@@ -1,0 +1,18 @@
+{
+  "slug": "together",
+  "name": "Together Platform",
+  "description": "Together Platform is the leading mentorship software that helps enterprises launch, manage, and scale world-class mentoring programs. We connect employees with mentors to accelerate professional development, improve retention, and build stronger workplace cultures.\n\nTogether does not provide mentorship to end users - all copy needs to, beyond a reasonable doubt, always appeal to the buyer, not the end user. Copy or CTAs should not create any sense that we help people find a mentor. instead, what we do is help people create mentorship programs for thier employees",
+  "logoPath": "assets/logo-1773847285913.svg",
+  "colors": {
+    "primary": "#0C1B54",
+    "secondary": "#00AEEF",
+    "accent": "#FFA440",
+    "background": "#FFFFFF",
+    "text": "#1A1A2E"
+  },
+  "fonts": [
+    "Inter"
+  ],
+  "tone": "Professional, approachable, innovative, enterprise-grade yet human",
+  "callsToAction": []
+}

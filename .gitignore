@@ -1,0 +1,12 @@
+node_modules/
+dist/
+output/
+uploads/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+.claude/
+data/history/
+data/generated-assets/

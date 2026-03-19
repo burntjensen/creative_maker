@@ -1,0 +1,3 @@
+# Program demand validation
+
+Michele: "And then if there's anything that you recommend because we've been sending out so many surveys and I'm worried about sending it another survey, right? Like I think people are burned out on surveys, maybe I do a poll, maybe do a Poly Poll, we have that in our Slack, but ***anything that you recommend when people are starting to think of like, hey, is this truly what our people want? Are they saying they want it?*** And then they don't want it? I just don't want to have people get excited, come in and then have no one, to connect with, you know what I mean?"[Link to snippet](https://us-23586.app.gong.io/call?id=4598190880590269565&highlights=%5B%7B%22type%22%3A%22SHARE%22%2C%22from%22%3A1171%2C%22to%22%3A1199%7D%5D)

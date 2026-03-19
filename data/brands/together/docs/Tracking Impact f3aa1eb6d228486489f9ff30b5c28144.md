@@ -1,0 +1,3 @@
+# Tracking Impact
+
+Uma: "...what made me interested in the e-mail that I found is… we have mentors in our organisation. So we have the leadership program going on for our leaders. However whenever we assign Mentor to the participants, we are not able to track them properly or measure the impact that mentors create with the..."[Link to snippet](https://us-23586.app.gong.io/call?id=8542968042937303403&highlights=%5B%7B%22type%22%3A%22SHARE%22%2C%22from%22%3A45%2C%22to%22%3A75%7D%5D)

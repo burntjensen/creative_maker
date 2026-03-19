@@ -1,0 +1,3 @@
+# Program Marketing
+
+Michele: "Learn how you kind of market it, get people excited about it, get the buy in because, I definitely am taking more of like in my development approach, I'm looking at things more through a marketing lens these days of like we're creating programs, I need to find like who are my sponsors? Like have an executive sponsor, maybe various executive sponsors, but then also like how do we market it?"[Link to snippet](https://us-23586.app.gong.io/call?id=4598190880590269565&highlights=%5B%7B%22type%22%3A%22SHARE%22%2C%22from%22%3A746%2C%22to%22%3A773%7D%5D)
